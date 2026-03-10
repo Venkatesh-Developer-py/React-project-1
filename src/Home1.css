@@ -1,0 +1,1306 @@
+
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  overflow-x:hidden;
+  font-family:'Poppins', sans-serif;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+
+
+/* ================= HERO ================= */
+
+.hero{
+  height:780px;
+  background-image:url("https://images.unsplash.com/photo-1486427944299-d1955d23e34d?q=80&w=2070");
+  background-size:cover;
+  background-position:center;
+  position:relative;
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.45);
+}
+
+.hero-overlay{
+  position:absolute;
+  top:45%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  color:white;
+  text-align:center;
+}
+
+.hero-overlay h1{
+  font-family:'Great Vibes', cursive;
+  font-size:88px;
+  letter-spacing:3px;
+  font-weight:400;
+}
+
+.hero-overlay h4,
+.hero-overlay p{
+  letter-spacing:2px;
+}
+
+.hero-overlay p{
+  font-size:20px;
+  margin-bottom:20px;
+}
+
+
+
+/* ================= HERO BUTTONS ================= */
+
+.btn-primary,
+.btn-secondary{
+  position:relative;
+  padding:12px 28px;
+  border:none;
+  background:#63c5b8;
+  color:rgb(248, 242, 242);
+  font-size:16px;
+  border-radius:6px;
+  cursor:pointer;
+  overflow:hidden;
+  margin-right:20px;
+}
+
+/* shine */
+.btn-primary::before,
+.btn-secondary::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:-120%;
+  width:60%;
+  height:100%;
+  background:linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.75),
+    transparent
+  );
+  transform:skewX(-25deg);
+}
+
+.btn-primary:hover::before,
+.btn-secondary:hover::before{
+  animation:shine .9s ease;
+  color: black;
+}
+
+@keyframes shine{
+  100%{
+    left:130%;
+  }
+}
+
+.btn-primary:hover,
+.btn-secondary:hover{
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+
+
+/* ================= SECOND BACKGROUND ================= */
+
+.cards-bg{
+  position:relative;
+  background-size:500px;
+  background-position:center;
+  background-repeat:repeat;
+  padding-top:180px;
+  padding-bottom:140px;
+}
+.cards-bg::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-40px;
+  width:100%;
+  height:40px;
+
+  background:
+    radial-gradient(circle at 20px 0, #fff 20px, transparent 20px) repeat-x;
+
+  background-size:40px 40px;
+
+  z-index:2;
+  pointer-events:none;
+}
+
+
+
+.cards-section{
+  position:relative;
+  z-index:2;
+  width:100%;
+  padding:0 70px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:35px;
+  margin-top:-260px;
+  margin-bottom:20px;
+}
+
+
+
+/* ================= CARD ================= */
+
+.card{
+  position:relative;
+  height:500px;
+  border-radius:22px;
+  overflow:hidden;
+  box-shadow:0 35px 80px rgba(0,0,0,0.18);
+  transition:.4s;
+  cursor:pointer;
+}
+
+.card:hover{
+  transform:translateY(-12px) scale(1.02);
+}
+
+.card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+
+
+/* ================= CARD OVERLAY ================= */
+
+.card-overlay{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  padding:26px 26px 40px;
+  color:white;
+  text-align:center;
+
+  background:linear-gradient(
+    transparent 15%,
+    rgba(0,0,0,0.82)
+  );
+}
+
+.card-overlay h2{
+  font-weight:600;
+  letter-spacing:1px;
+}
+
+
+
+/* ===== CARD BUTTON ===== */
+
+.card-overlay button{
+  position:relative;
+  margin-top:18px;
+  padding:14px 26px;
+  font-size:17px;
+  font-weight:500;
+  border:none;
+  background:#7ed7cc;
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+  box-shadow:0 6px 18px rgba(0,0,0,0.18);
+  transition:.3s;
+}
+
+.card-overlay button:hover{
+  background:#63c5b8;
+  transform:scale(1.05);
+}
+
+/* accent line */
+.card-overlay button::before{
+  content:"";
+  position:absolute;
+  top:-10px;
+  left:50%;
+  transform:translateX(-50%);
+  width:55px;
+  height:4px;
+  background:#7ed7cc;
+  border-radius:10px;
+}
+
+
+
+/* ================= CENTER TEXT SECTION ================= */
+
+.party-section{
+  position:relative;
+  z-index:2;
+  max-width:950px;
+  margin:30px auto 0;
+  text-align:center;
+}
+
+
+
+/* ===== GLASS CUPCAKE ICON ===== */
+
+.party-icon{
+  width:200px;
+  height:200px;
+  padding:25px;
+  margin-bottom:20px;
+  border-radius:50%;
+  background:rgba(255,255,255,0.35);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  box-shadow:0 8px 30px rgba(0,0,0,0.15);
+  object-fit:contain;
+}
+
+
+
+/* ===== TEXT ===== */
+
+.party-title{
+  font-family:'Great Vibes', cursive;
+  font-size:54px;
+  color:#06a28d;
+  letter-spacing:2px;
+  margin-bottom:25px;
+}
+
+.party-text{
+  font-size:26px;
+  line-height:1.7;
+  color:#222;
+  margin-bottom:20px;
+}
+
+.party-sub{
+  font-size:18px;
+  color:#666;
+}
+
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+  .cards-section{
+    grid-template-columns:repeat(2,1fr);
+    margin-top:-220px;
+  }
+
+}
+
+@media(max-width:650px){
+
+  .hero{
+    height:640px;
+  }
+
+  .cards-section{
+    grid-template-columns:1fr;
+    margin-top:-180px;
+    padding:0 25px;
+  }
+
+  .hero-overlay h1{
+    font-size:48px;
+  }
+
+  .party-title{
+    font-size:34px;
+  }
+
+  .party-text{
+    font-size:18px;
+  }
+
+}
+/* ================= WHAT WE OFFER ================= */
+
+.offer-section{
+  position:relative;
+  padding:140px 80px;
+  background-size:cover;
+  background-position:center;
+}
+
+.offer-overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.75);
+}
+
+.offer-container{
+  position:relative;
+  z-index:2;
+  max-width:1300px;
+  margin:auto;
+  text-align:center;
+}
+
+.offer-title{
+  font-family:'Great Vibes', cursive;
+  font-size:64px;
+  color:white;
+  margin-bottom:20px;
+}
+
+.offer-sub{
+  color:#ddd;
+  max-width:750px;
+  margin:auto;
+  line-height:1.7;
+  margin-bottom:70px;
+}
+
+
+
+/* GRID */
+
+.offer-grid{
+  display:grid;
+  grid-template-columns:420px 1fr;
+  gap:80px;
+  align-items:center;
+}
+
+
+
+/* LEFT IMAGE */
+
+.offer-image img{
+  width:100%;
+  border-radius:16px;
+  box-shadow:0 30px 60px rgba(0,0,0,.4);
+}
+
+
+
+/* RIGHT ITEMS */
+
+.offer-items{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:45px;
+  text-align:left;
+}
+
+
+
+.offer-item{
+  display:flex;
+  gap:18px;
+  align-items:flex-start;
+  color:white;
+}
+
+
+
+.icon{
+  font-size:38px;
+  color:#63c5b8;
+}
+
+
+
+.offer-item h3{
+  font-family:'Great Vibes', cursive;
+  font-size:28px;
+  margin-bottom:6px;
+}
+
+.offer-item p{
+  color:#ccc;
+  font-size:15px;
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:1100px){
+
+  .offer-grid{
+    grid-template-columns:1fr;
+  }
+
+  .offer-image{
+    max-width:420px;
+    margin:auto;
+  }
+
+  .offer-items{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+
+  .offer-item{
+    justify-content:center;
+  }
+
+}
+
+/* ================= BIG CAKE SHOWCASE ================= */
+
+.cake-showcase{
+  width:100%;
+  padding:120px 2%;
+  background:#f7f7f7;
+}
+
+/* GRID */
+.inline-cake-grid{
+
+  width:100%;
+  display:grid;
+
+  grid-template-columns:repeat(4, 1fr);
+
+  gap:40px;
+}
+
+/* CARD */
+.inline-cake-card{
+
+  position:relative;
+  width:100%;
+  height:420px;   /* ⭐ BIG SIZE */
+
+  border-radius:22px;
+  overflow:hidden;
+
+  cursor:pointer;
+  transition:.45s cubic-bezier(.22,.61,.36,1);
+}
+
+.inline-cake-card:hover{
+  transform:translateY(-14px) scale(1.03);
+  box-shadow:0 30px 70px rgba(0,0,0,.25);
+}
+
+/* IMAGE */
+.inline-cake-card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .7s ease;
+}
+
+.inline-cake-card:hover img{
+  transform:scale(1.1);
+}
+
+/* OVERLAY */
+.inline-overlay{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  padding:28px;
+  color:white;
+
+  background:linear-gradient(
+    transparent,
+    rgba(0,0,0,.85)
+  );
+}
+
+.inline-overlay h2{
+  font-family:'Great Vibes', cursive;
+  font-size:38px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+  .inline-cake-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+}
+
+@media(max-width:650px){
+
+  .inline-cake-grid{
+    grid-template-columns:1fr;
+  }
+
+}
+/* 🔥 FORCE FULL WIDTH DELIVERY SECTION */
+
+.delivery-section{
+  width:100%;
+  padding:100px 0;   /* remove side padding */
+}
+
+
+/* container can stay centered */
+.delivery-container{
+  width:90%;
+  max-width:1400px;
+  margin:auto;
+}
+
+
+/* ⭐⭐⭐ THIS IS THE REAL FIX ⭐⭐⭐ */
+
+.inline-cake-grid{
+
+  width:100vw;                 /* take FULL viewport */
+  margin-left:calc(-50vw + 50%); /* break out of container */
+
+  padding:80px 5%;            /* nice side breathing */
+
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:40px;
+}
+/* ================= DELIVERY ================= */
+
+.delivery-section{
+  width:100%;
+  padding:100px 0; /* remove side padding */
+  overflow:hidden; /* prevent horizontal scroll */
+}
+
+/* keep text area centered */
+.delivery-container{
+  width:90%;
+  max-width:1400px;
+  margin:auto;
+
+  display:flex;
+  gap:70px;
+}
+
+/* stack on mobile */
+@media(max-width:1000px){
+  .delivery-container{
+    flex-direction:column;
+  }
+}
+
+
+/* ⭐⭐⭐ SUPER IMPORTANT — FULL WIDTH BREAKOUT ⭐⭐⭐ */
+
+.inline-cake-grid{
+
+  width:100vw;                 
+  margin-left:calc(-50vw + 50%);
+  margin-top:80px;
+
+  padding:0 5%;
+
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:40px;
+}
+
+
+/* BIG cards */
+.inline-cake-card{
+
+  position:relative;
+  height:420px;
+
+  border-radius:22px;
+  overflow:hidden;
+  cursor:pointer;
+
+  transition:.45s cubic-bezier(.22,.61,.36,1);
+}
+
+.inline-cake-card:hover{
+  transform:translateY(-14px) scale(1.03);
+  box-shadow:0 30px 70px rgba(0,0,0,.25);
+}
+
+.inline-cake-card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .7s ease;
+}
+
+.inline-cake-card:hover img{
+  transform:scale(1.1);
+}
+
+
+/* overlay */
+.inline-overlay{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  padding:28px;
+  color:white;
+
+  background:linear-gradient(
+    transparent,
+    rgba(0,0,0,.85)
+  );
+}
+
+.inline-overlay h2{
+  font-family:'Great Vibes', cursive;
+  font-size:38px;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:1200px){
+  .inline-cake-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:650px){
+  .inline-cake-grid{
+    grid-template-columns:1fr;
+  }
+}
+/* ================= DELIVERY SECTION ================= */
+
+.delivery-section{
+  width:100%;
+  padding:120px 0;
+  background:#f7f7f7;
+}
+
+/* container */
+.delivery-container{
+  width:90%;
+  max-width:1350px;
+  margin:auto;
+
+  display:flex;
+  gap:80px;
+  align-items:flex-start;
+}
+
+/* LEFT SIDE */
+
+.delivery-left{
+  flex:1;
+}
+
+.delivery-left h2{
+  font-family:'Great Vibes', cursive;
+  font-size:56px;
+  font-weight:400;
+}
+
+.subtitle{
+  color:#9a9a9a;
+  font-size:20px;
+}
+
+.underline{
+  width:60px;
+  height:4px;
+  background:#63c5b8;
+  margin:20px 0 30px;
+}
+
+.delivery-left p{
+  color:#333;
+  line-height:1.8;
+  margin-bottom:18px;
+}
+
+/* BUTTON */
+
+.start{
+  margin-top:20px;
+  padding:14px 34px;
+  border:none;
+  border-radius:8px;
+  background:#63c5b8;
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.start:hover{
+  transform:translateY(-4px);
+  box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+
+/* ================= ACCORDION ================= */
+
+.delivery-right{
+  flex:1;
+}
+
+/* CARD STYLE accordion */
+.accordion{
+  background:#63b7b2;
+  margin-bottom:22px;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+/* header */
+.accordion-header{
+  padding:22px 26px;
+  color:white;
+  font-size:20px;
+  font-weight:600;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  cursor:pointer;
+}
+
+/* body */
+.accordion-body{
+  background:white;
+  padding:30px;
+  color:#444;
+}
+
+
+/* ================= MAP ================= */
+
+.map-image{
+  width:100%;
+  max-width:520px;
+  display:block;
+  margin:0 auto 25px;
+}
+
+/* country grid */
+.country-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+}
+
+.country-grid p{
+  font-weight:500;
+}
+
+
+/* ================= DEALER ================= */
+
+.dealer-top{
+  display:flex;
+  gap:25px;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+.dealer-img{
+  width:220px;
+  border-radius:12px;
+}
+
+.dealer-bottom{
+  line-height:1.7;
+}
+
+
+/* ================= CAKE GRID ================= */
+
+/* FULL WIDTH BREAKOUT */
+.inline-cake-grid{
+
+  width:100vw;
+  margin-left:calc(-50vw + 50%);
+  margin-top:120px;
+
+  padding:0 5%;
+  
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:40px;
+}
+
+.inline-cake-card{
+  position:relative;
+  height:420px;
+  border-radius:22px;
+  overflow:hidden;
+  cursor:pointer;
+  transition:.4s;
+}
+
+.inline-cake-card:hover{
+  transform:translateY(-12px) scale(1.03);
+  box-shadow:0 25px 60px rgba(0,0,0,.25);
+}
+
+.inline-cake-card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:.6s;
+}
+
+.inline-cake-card:hover img{
+  transform:scale(1.1);
+}
+
+.inline-overlay{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  padding:26px;
+  color:white;
+  background:linear-gradient(transparent, rgba(0,0,0,.85));
+}
+
+.inline-overlay h2{
+  font-family:'Great Vibes', cursive;
+  font-size:36px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1100px){
+
+  .delivery-container{
+    flex-direction:column;
+  }
+
+  .inline-cake-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:650px){
+
+  .inline-cake-grid{
+    grid-template-columns:1fr;
+  }
+
+  .delivery-left h2{
+    font-size:40px;
+  }
+}
+/* HEADER FLEX */
+.acc-title{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+/* icon box */
+.acc-icon{
+  background:rgba(255,255,255,.2);
+  padding:8px 10px;
+  border-radius:6px;
+  font-size:18px;
+}
+
+/* softer premium teal */
+.accordion{
+  background:#66bfb9;
+  border-radius:12px;
+}
+
+/* bigger header */
+.accordion-header{
+  padding:24px 28px;
+  font-size:22px;
+}
+
+/* arrow animation */
+.arrow{
+  transition:.35s;
+}
+
+.rotate{
+  transform:rotate(180deg);
+}
+/* ⭐⭐⭐ PERFECT COUNTRY GRID ⭐⭐⭐ */
+
+.country-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr); /* EXACT like design */
+  gap:18px 60px;
+  margin-top:20px;
+}
+
+/* align text + icon */
+.country-grid p{
+  font-size:18px;
+  font-weight:500;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+/* TEAL CHECK ICON */
+.country-grid p::before{
+  content:"✔";
+  color:#63c5b8;
+  font-size:20px;
+  font-weight:bold;
+}
+/* ================= STATS ================= */
+
+.stats-section{
+  padding:140px 5%;
+  text-align:center;
+
+  background-size:contain;   /* ⭐ VERY IMPORTANT */
+  background-repeat:repeat;  /* ⭐ makes pattern look same */
+  background-position:center;
+
+  position:relative;
+}
+
+
+.stats-section::before{
+  background:rgba(255,255,255,0.88);
+}
+
+
+/* keep content above overlay */
+.stats-container{
+  position:relative;
+  z-index:2;
+}
+
+/* cupcake image */
+.stats-cake{
+  width:90px;
+  margin-bottom:20px;
+}
+
+/* title */
+.stats-title{
+  font-family:'Great Vibes', cursive;
+  font-size:48px;
+}
+
+/* subtitle */
+.stats-sub{
+  color:#666;
+  margin-bottom:80px;
+  font-size:20px;
+}
+
+/* GRID */
+.stats-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:40px;
+}
+
+/* number */
+.stat h1{
+  font-size:95px;
+  color:#63c5b8;
+  font-weight:700;
+}
+
+/* label */
+.stat span{
+  font-size:18px;
+}
+/* ================= BRAND SECTION ================= */
+
+.brand-section{
+  width:100%;
+  padding:120px 6%;
+  /* background:#f7f7f7; */
+}
+
+/* GRID */
+.brand-grid{
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  gap:30px;
+  margin-right: 30px;
+  margin-left: 30px;
+}
+
+/* CARD */
+.brand-card{
+  position:relative;
+  height:150px;
+  border-radius:14px;
+  background:white;
+  overflow:hidden;
+  cursor:pointer;
+  transition:.35s;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border:1px solid #eee;
+}
+
+/* IMAGE */
+.brand-card img{
+  width:75%;
+  height:75%;
+  object-fit:contain;
+  transition:.4s;
+}
+
+/* HOVER LIFT */
+.brand-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+/* ZOOM IMAGE */
+.brand-card:hover img{
+  transform:scale(1.1);
+}
+
+/* OVERLAY */
+.brand-overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(99,197,184,.92);
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  opacity:0;
+  transition:.35s;
+}
+
+/* SHOW OVERLAY */
+.brand-card:hover .brand-overlay{
+  opacity:1;
+}
+
+/* BUTTON */
+.brand-overlay button{
+  padding:10px 18px;
+  border:none;
+  background:white;
+  color:#333;
+  font-weight:600;
+  border-radius:6px;
+  cursor:pointer;
+}
+/* ================= OFFER BANNER ================= */
+
+.offer-banner{
+  width:90%;
+  margin:80px auto;
+
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+
+  border-radius:6px;
+  overflow:hidden;
+}
+
+/* LEFT IMAGE */
+.offer-left img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+/* RIGHT SIDE */
+.offer-right{
+  background:#63c5b8;
+  color:white;
+
+  padding:80px 60px;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+/* TEXT */
+.offer-right h2{
+  font-family:'Great Vibes', cursive;
+  font-size:48px;
+  margin-bottom:10px;
+}
+
+.offer-right h4{
+  letter-spacing:2px;
+  margin-bottom:30px;
+}
+
+/* COOKIE ICON */
+.cookie{
+  font-size:48px;
+  margin-bottom:25px;
+}
+
+/* PARAGRAPH */
+.offer-right p{
+  max-width:420px;
+  line-height:1.7;
+  margin-bottom:35px;
+}
+
+/* BUTTON */
+.offer-right button{
+  padding:14px 34px;
+  border:none;
+  background:#0d7c77;
+  color:white;
+  border-radius:6px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.offer-right button:hover{
+  background:#095e5a;
+  transform:translateY(-3px);
+}
+@media(max-width:900px){
+
+  .offer-banner{
+    grid-template-columns:1fr;
+  }
+
+  .offer-right{
+    padding:60px 30px;
+  }
+
+}
+/* ================= BLOG SECTION ================= */
+
+.blog-section{
+
+  padding:140px 5%;
+
+  background-size:contain;
+  background-repeat:repeat;
+  background-position:center;
+
+  text-align:center;
+  
+}
+
+/* container */
+.blog-container{
+  max-width:1300px;
+  margin:auto;
+  
+}
+
+/* cupcake icon */
+.blog-icon{
+  width:90px;
+  margin-bottom:20px;
+}
+
+/* title */
+.blog-title{
+  font-family:'Great Vibes', cursive;
+  font-size:52px;
+}
+
+/* subtitle */
+.blog-sub{
+  color:#666;
+  margin-bottom:70px;
+  font-size:20px;
+}
+
+
+/* GRID */
+.blog-grid{
+
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:40px;
+}
+
+
+/* CARD */
+.blog-card{
+  box-shadow:0 20px 50px rgba(0,0,0,.12);
+  background:white;
+  border-radius:14px;
+  overflow:hidden;
+
+  text-align:left;
+
+  transition:.35s;
+  cursor:pointer;
+}
+
+/* image */
+.blog-card img{
+
+  width:100%;
+  height:240px;
+  object-fit:cover;
+}
+
+/* hover lift */
+.blog-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 50px rgba(0,0,0,.12);
+}
+
+
+/* content */
+.blog-content{
+  padding:26px;
+}
+
+/* heading */
+.blog-content h3{
+  font-family:'Playfair Display', serif;
+  font-size:24px;
+  margin-bottom:14px;
+  line-height:1.4;
+}
+
+/* category */
+.blog-category{
+  color:#63c5b8;
+  font-weight:500;
+}
+
+
+/* ========= RESPONSIVE ========= */
+
+@media(max-width:1000px){
+
+  .blog-grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .blog-grid{
+    grid-template-columns:1fr;
+  }
+
+}

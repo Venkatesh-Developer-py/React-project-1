@@ -1,0 +1,146 @@
+/* ================= FOOTER ================= */
+
+.footer{
+  position:relative;
+  color:white;
+  padding-top:120px;
+  background-size:cover;
+  background-position:center;
+}
+
+/* DARK OVERLAY */
+.footer-overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.65);
+}
+
+/* CONTAINER */
+.footer-container{
+  position:relative;
+  z-index:2;
+
+  max-width:1400px;
+  margin:auto;
+
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:70px;
+
+  padding:0 5% 80px;
+}
+
+/* HEADINGS */
+.footer-col h3{
+  font-family:'Great Vibes', cursive;
+  font-size:28px;
+}
+
+/* LINE */
+.footer-line{
+  width:60px;
+  height:3px;
+  background:#63c5b8;
+  margin:12px 0 20px;
+}
+
+/* TEXT */
+.footer-col p{
+  margin-bottom:14px;
+  color:#ddd;
+}
+
+/* RECENT POSTS */
+.recent{
+  display:flex;
+  gap:15px;
+  margin-bottom:18px;
+}
+
+.recent img{
+  width:70px;
+  height:70px;
+  object-fit:cover;
+  border-radius:6px;
+}
+
+.recent h4{
+  font-size:15px;
+  margin-bottom:5px;
+}
+
+.recent span{
+  font-size:13px;
+  color:#63c5b8;
+}
+
+/* QUICK LINKS */
+.footer-col ul{
+  list-style:none;
+}
+
+.footer-col li{
+  margin-bottom:10px;
+  color:#ddd;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.footer-col li:hover{
+  color:#63c5b8;
+  padding-left:6px;
+}
+
+/* HOURS */
+.hours{
+  display:flex;
+  justify-content:space-between;
+  border-bottom:1px dashed rgba(255,255,255,.25);
+  padding:6px 0;
+  margin-bottom:6px;
+}
+
+/* ================= BOTTOM ================= */
+
+.footer-bottom{
+
+  position:relative;
+  z-index:2;
+
+  background:#63c5b8;
+  padding:20px 5%;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.bottom-links span{
+  margin-left:20px;
+  cursor:pointer;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1100px){
+
+  .footer-container{
+    grid-template-columns:1fr 1fr;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .footer-container{
+    grid-template-columns:1fr;
+  }
+
+  .footer-bottom{
+    text-align:center;
+    gap:10px;
+  }
+
+}
